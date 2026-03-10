@@ -9,7 +9,7 @@
 </head>
 <body>
     <form id="form1" runat="server">
-        <div>
+        <div style="background-color: #99CCFF">
             <asp:Label ID="Label1" runat="server" Font-Bold="True" Text="Enter Product"></asp:Label>
             <br />
             <br />

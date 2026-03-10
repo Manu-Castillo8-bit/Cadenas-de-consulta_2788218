@@ -1,21 +1,21 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\Cadenas de consulta\\",
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\Pr\u00E1ctica 3\\ASPX\\Cadenas de consulta\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{05A6E515-777E-47F3-9F82-8939BE0521C2}|Cadenas de consulta\\Cadenas de consulta.csproj|C:\\Users\\User\\Desktop\\Cadenas de consulta\\cadenas de consulta\\productconfirmsessionvariables.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "AbsoluteMoniker": "D:0:0:{05A6E515-777E-47F3-9F82-8939BE0521C2}|Cadenas de consulta\\Cadenas de consulta.csproj|c:\\users\\user\\desktop\\pr\u00E1ctica 3\\aspx\\cadenas de consulta\\cadenas de consulta\\productconfirmsessionvariables.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
       "RelativeMoniker": "D:0:0:{05A6E515-777E-47F3-9F82-8939BE0521C2}|Cadenas de consulta\\Cadenas de consulta.csproj|solutionrelative:cadenas de consulta\\productconfirmsessionvariables.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{05A6E515-777E-47F3-9F82-8939BE0521C2}|Cadenas de consulta\\Cadenas de consulta.csproj|C:\\Users\\User\\Desktop\\Cadenas de consulta\\cadenas de consulta\\productconfirmsessionvariables.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{05A6E515-777E-47F3-9F82-8939BE0521C2}|Cadenas de consulta\\Cadenas de consulta.csproj|C:\\Users\\User\\Desktop\\Pr\u00E1ctica 3\\ASPX\\Cadenas de consulta\\cadenas de consulta\\productconfirmsessionvariables.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{05A6E515-777E-47F3-9F82-8939BE0521C2}|Cadenas de consulta\\Cadenas de consulta.csproj|solutionrelative:cadenas de consulta\\productconfirmsessionvariables.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{05A6E515-777E-47F3-9F82-8939BE0521C2}|Cadenas de consulta\\Cadenas de consulta.csproj|c:\\users\\user\\desktop\\cadenas de consulta\\cadenas de consulta\\webform1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{05A6E515-777E-47F3-9F82-8939BE0521C2}|Cadenas de consulta\\Cadenas de consulta.csproj|C:\\Users\\User\\Desktop\\Pr\u00E1ctica 3\\ASPX\\Cadenas de consulta\\cadenas de consulta\\webform1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{05A6E515-777E-47F3-9F82-8939BE0521C2}|Cadenas de consulta\\Cadenas de consulta.csproj|solutionrelative:cadenas de consulta\\webform1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{05A6E515-777E-47F3-9F82-8939BE0521C2}|Cadenas de consulta\\Cadenas de consulta.csproj|C:\\Users\\User\\Desktop\\Cadenas de consulta\\cadenas de consulta\\webform1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "AbsoluteMoniker": "D:0:0:{05A6E515-777E-47F3-9F82-8939BE0521C2}|Cadenas de consulta\\Cadenas de consulta.csproj|C:\\Users\\User\\Desktop\\Pr\u00E1ctica 3\\ASPX\\Cadenas de consulta\\cadenas de consulta\\webform1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
       "RelativeMoniker": "D:0:0:{05A6E515-777E-47F3-9F82-8939BE0521C2}|Cadenas de consulta\\Cadenas de consulta.csproj|solutionrelative:cadenas de consulta\\webform1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     }
   ],
@@ -36,9 +36,9 @@
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "WebForm1.aspx",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Cadenas de consulta\\Cadenas de consulta\\WebForm1.aspx",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Pr\u00E1ctica 3\\ASPX\\Cadenas de consulta\\Cadenas de consulta\\WebForm1.aspx",
               "RelativeDocumentMoniker": "Cadenas de consulta\\WebForm1.aspx",
-              "ToolTip": "C:\\Users\\User\\Desktop\\Cadenas de consulta\\Cadenas de consulta\\WebForm1.aspx",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Pr\u00E1ctica 3\\ASPX\\Cadenas de consulta\\Cadenas de consulta\\WebForm1.aspx",
               "RelativeToolTip": "Cadenas de consulta\\WebForm1.aspx",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
               "WhenOpened": "2026-03-09T22:33:18.321Z",
@@ -48,9 +48,9 @@
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "WebForm1.aspx.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Cadenas de consulta\\Cadenas de consulta\\WebForm1.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Pr\u00E1ctica 3\\ASPX\\Cadenas de consulta\\Cadenas de consulta\\WebForm1.aspx.cs",
               "RelativeDocumentMoniker": "Cadenas de consulta\\WebForm1.aspx.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\Cadenas de consulta\\Cadenas de consulta\\WebForm1.aspx.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Pr\u00E1ctica 3\\ASPX\\Cadenas de consulta\\Cadenas de consulta\\WebForm1.aspx.cs",
               "RelativeToolTip": "Cadenas de consulta\\WebForm1.aspx.cs",
               "ViewState": "AgIAAAgAAAAAAAAAAAAUwCgAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -61,9 +61,9 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "ProductConfirmSessionVariables.aspx.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Cadenas de consulta\\Cadenas de consulta\\ProductConfirmSessionVariables.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Pr\u00E1ctica 3\\ASPX\\Cadenas de consulta\\Cadenas de consulta\\ProductConfirmSessionVariables.aspx.cs",
               "RelativeDocumentMoniker": "Cadenas de consulta\\ProductConfirmSessionVariables.aspx.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\Cadenas de consulta\\Cadenas de consulta\\ProductConfirmSessionVariables.aspx.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Pr\u00E1ctica 3\\ASPX\\Cadenas de consulta\\Cadenas de consulta\\ProductConfirmSessionVariables.aspx.cs",
               "RelativeToolTip": "Cadenas de consulta\\ProductConfirmSessionVariables.aspx.cs",
               "ViewState": "AgIAAA4AAAAAAAAAAAAqwCQAAABBAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -74,9 +74,9 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "ProductConfirmSessionVariables.aspx",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Cadenas de consulta\\Cadenas de consulta\\ProductConfirmSessionVariables.aspx",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Pr\u00E1ctica 3\\ASPX\\Cadenas de consulta\\Cadenas de consulta\\ProductConfirmSessionVariables.aspx",
               "RelativeDocumentMoniker": "Cadenas de consulta\\ProductConfirmSessionVariables.aspx",
-              "ToolTip": "C:\\Users\\User\\Desktop\\Cadenas de consulta\\Cadenas de consulta\\ProductConfirmSessionVariables.aspx",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Pr\u00E1ctica 3\\ASPX\\Cadenas de consulta\\Cadenas de consulta\\ProductConfirmSessionVariables.aspx",
               "RelativeToolTip": "Cadenas de consulta\\ProductConfirmSessionVariables.aspx",
               "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
